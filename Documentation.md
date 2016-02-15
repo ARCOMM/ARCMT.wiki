@@ -62,3 +62,6 @@ To call the function we created above simply execute to following line of code. 
 ```sqf
 _markerName = [MyUnitName, 60] call ARC_fnc_addTrackingMarker;
 ```
+
+### Contributing a Function
+If you want your function to be added to the framework simply fork this repository and submit a pull request. There are plenty of Git/GitHub guides out there to get you started.
