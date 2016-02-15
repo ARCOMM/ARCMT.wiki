@@ -25,7 +25,7 @@ class addTrackingMarker {};
 Now you can create the function file. The file should reside in the same path you defined above, for example `f\arc\markers`. All function files need to be named specifically. Always start with `fn_` followed by your function name, for example `fn_addTrackingMarker.sqf`.
 
 Inside your newly created file is where your function's code lives. For this example the function will simply create a marker on the given unit and then proceed to track the marker on the units position until the unit dies.
-```js
+```sqf
 // If this isn't being executed on the server, exit script
 if (!isServer) exitWith {};
 
@@ -58,3 +58,7 @@ _markerName
 ```
 
 ### Calling a function
+To call the function we created above simply execute to following line of code. This can be placed in the `init.sqf` or be called during the mission. Parameters are passed in via the array at the start. Our function requires a unit object and a delay in seconds.
+```sqf
+_markerName = [MyUnitName, 60] call ARC_fnc_addTrackingMarker;
+```
