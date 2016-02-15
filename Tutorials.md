@@ -1,8 +1,23 @@
 ## Getting Started
+The first step to creating your mission is to download the ARCMF. I recommend you download it every time you make a mission just to make sure you have the latest version. If you're comfortable using Git then by all means use Git. You can download ARCMF by going to https://github.com/ARCOMM/ARCMF and clicking `Download Zip`.
+
+Extract the Zip file somewhere and inside the folder you should see a folder called `ARCMF-master`. Inside that there's the mission folder. Copy the folder `ARCMF.VR` to your Arma 3 Mission directory, for me it's `C:\Users\James\Documents\Arma 3 - Other Profiles\Kingsley\Missions`
+
+Now load up Arma 3 Sync and go to the `Launcher Options` tab. Make sure `Show Script Errors` is checked. This will help you debug your mission as it will highlight any errors in your scripts. I recommend un-checking this option when not mission making however.
+
+Once in-game, load up the editor, pick your desired map and then continue to the `Mission Details` stage.
 
 ***
 
 ## Mission Details
+This stage is where you'll setup your mission name, briefing, general outline of the mission and sort out some files. First off you need to rename the folder you copied in step 1. Currently it's called `ARCMF.VR`. You need to rename it following the naming structure we have. So for this example I am creating a mission called `The Lost Patrol` and it's a COOP (vs AI). The name would be this: `ARC_COOP_TheLostPatrol_K.Utes`. Notice the underscores - these are very important; you don't want to have any %20's in there. Also notice the `.Utes` there. This is where you'll define which map your mission is on. If you're unsure on what the map is called, you can simply load the map in the editor and save a blank mission and then see what folder it created.
+
+Now go inside the mission folder and open up the `description.ext` in [Notepad++](https://notepad-plus-plus.org/). At the top of the file you'll see `onLoadName`, `onLoadMission` and `author`. This is what is displayed in-game when loading the mission. So for my example I will do the following:
+```cfg
+onLoadName = "The Lost Patrol";
+onLoadMission = "A lost fireteam make their way back to base.";
+author = "Kingsley";
+```
 
 ***
 
