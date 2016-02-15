@@ -28,6 +28,9 @@ Once you're done with those options, click `Ok` and then save the mission (flopp
 ***
 
 ## Staging the Environment
+In this stage you'll setup the environment of the mission. This is one of the best ways to make a dramatic mission or to convey a certain feeling in the player. Here I'll show you how to setup some subtle fog and also how to make the weather/time perfect.
+
+For my mission example I want there to be a sun rise with some low fog around the ankles.
 
 ***
 
