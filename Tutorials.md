@@ -3,6 +3,8 @@ The first step to creating your mission is to download the ARCMF. I recommend yo
 
 Extract the Zip file somewhere and inside the folder you should see a folder called `ARCMF-master`. Inside that there's the mission folder. Copy the folder `ARCMF.VR` to your Arma 3 Mission directory, for me it's `C:\Users\James\Documents\Arma 3 - Other Profiles\Kingsley\Missions`
 
+![Mission Folder](http://i.imgur.com/LXtZCqA.png)
+
 Now load up Arma 3 Sync and go to the `Launcher Options` tab. Make sure `Show Script Errors` is checked. This will help you debug your mission as it will highlight any errors in your scripts. I recommend un-checking this option when not mission making however.
 
 Once in-game, load up the editor, pick your desired map and then continue to the `Mission Details` stage.
@@ -18,6 +20,10 @@ onLoadName = "The Lost Patrol";
 onLoadMission = "A lost fireteam make their way back to base.";
 author = "Kingsley";
 ```
+
+Now open up the mission in the editor. Click on the weather icon (at the top, it has a sun behind a cloud). You'll see the mission name and description. This is what's shown in the mission selection screen for the admin so you'll want to make this the same as the folder name eg. `ARC_COOP_TheLostPatrol_K` (you don't need to include the map). Also add in the same description as in the `description.ext` file. In this window you can also setup the mission time and weather settings. If you're making a night mission, make sure you have your gamma setup correctly so that you don't accidentally make the mission too dark (unless that's what you want).
+
+Once you're done with those options, click `Ok` and then save the mission (floppy disk icon).
 
 ***
 
