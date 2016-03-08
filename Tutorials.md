@@ -1,1 +1,1 @@
-## [EP1 - Getting Started](http://www.youtube.com/watch?v=sRl7mgrEXFU)
+## [EP1 - Getting Started](https://www.youtube.com/watch?v=XFTR70j_8u0)
