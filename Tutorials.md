@@ -3,3 +3,4 @@
 ## [EP3 - Loadouts](https://www.youtube.com/watch?v=1C_n9RryuV0)
 ## [EP4 - Radios](https://www.youtube.com/watch?v=IsXmPVvXIjA)
 ## [EP5 - Briefing & Markers](https://www.youtube.com/watch?v=eAoVwCSo_Qo)
+## [EP6 - Enemy AI](https://www.youtube.com/watch?v=KzuMTaiAr_0)
