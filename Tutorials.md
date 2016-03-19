@@ -4,3 +4,4 @@
 ## [EP4 - Radios](https://www.youtube.com/watch?v=IsXmPVvXIjA)
 ## [EP5 - Briefing & Markers](https://www.youtube.com/watch?v=eAoVwCSo_Qo)
 ## [EP6 - Enemy AI](https://www.youtube.com/watch?v=KzuMTaiAr_0)
+## [EP7 - AI Gear](https://www.youtube.com/watch?v=BZgtJcgfU4k)
