@@ -29,10 +29,7 @@ Inside your newly created file is where your function's code lives. For this exa
 // If this isn't being executed on the server, exit script
 if (!isServer) exitWith {};
 
-private ["_unit","_delay"];
-
-_unit = _this select 0;
-_delay = _this select 1;
+params ["_unit","_delay"];
 
 // Create the marker
 _markerName = format ["TrackingMarker_%1", name _unit];
