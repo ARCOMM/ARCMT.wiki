@@ -18,6 +18,8 @@ Target name is a name of a connected player and will apply their loadout to the 
 
 Both target name and recipient name are names of connected players. The loadout of target name will be applied to the recipient.
 
+All methods will log the loadout assignation in chat globally.
+
 ## #groupname
 
 #### Syntax
