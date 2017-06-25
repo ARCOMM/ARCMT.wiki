@@ -1,7 +1,0 @@
-## [EP1 - Getting Started](https://www.youtube.com/watch?v=XFTR70j_8u0)
-## [EP2 - Environment](https://www.youtube.com/watch?v=Eb_wyy_PaR0)
-## [EP3 - Loadouts](https://www.youtube.com/watch?v=1C_n9RryuV0)
-## [EP4 - Radios](https://www.youtube.com/watch?v=IsXmPVvXIjA)
-## [EP5 - Briefing & Markers](https://www.youtube.com/watch?v=eAoVwCSo_Qo)
-## [EP6 - Enemy AI](https://www.youtube.com/watch?v=KzuMTaiAr_0)
-## [EP7 - AI Gear](https://www.youtube.com/watch?v=BZgtJcgfU4k)
